@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Instalación y Mantenimiento 3</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #1a1a2e;
+      color: #e0e0e0;
+    }
+
+    /* ===== PAGINAS ===== */
+    .pagina {
+      display: none;
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .pagina.activa {
+      display: block;
+    }
+
+    /* ===== PAGINA PRINCIPAL ===== */
+    #principal {
+      text-align: center;
+      padding-top: 80px;
+    }
+
+    #principal h1 {
+      font-size: 2em;
+      color: #00b4d8;
+      margin-bottom: 10px;
+    }
+
+    #principal p {
+      font-size: 1.1em;
+      margin: 5px 0;
+      color: #ccc;
+    }
+
+    .botones {
+      margin-top: 50px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn-mes {
+      background-color: #0077b6;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      font-size: 1.1em;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .btn-mes:hover {
+      background-color: #00b4d8;
+    }
+
+    /* ===== BOTON VOLVER ===== */
+    .btn-volver {
+      background-color: #444;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 0.95em;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 30px;
+    }
+
+    .btn-volver:hover {
+      background-color: #666;
+    }
+
+    /* ===== CONTENIDO MESES ===== */
+    h2 {
+      color: #00b4d8;
+      border-bottom: 2px solid #0077b6;
+      padding-bottom: 6px;
+      margin-top: 40px;
+    }
+
+    h3 {
+      color: #90e0ef;
+      margin-top: 25px;
+    }
+
+    p {
+      line-height: 1.7;
+      margin: 6px 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      line-height: 1.8;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    strong {
+      color: #caf0f8;
+    }
+
+    /* ===== TABLA ===== */
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid #444;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #0077b6;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #16213e;
+    }
+
+    /* ===== INFORME ===== */
+    .informe {
+      background-color: #16213e;
+      border-left: 4px solid #00b4d8;
+      padding: 15px 20px;
+      margin-top: 15px;
+      border-radius: 6px;
+    }
+
+    .informe p {
+      margin: 5px 0;
+    }
+
+  </style>
+</head>
+<body>
+
+<!-- ===== PAGINA PRINCIPAL ===== -->
+<div id="principal" class="pagina activa">
+  <h1>Instalación y Mantenimiento 3</h1>
+  <p><strong>Profesor:</strong> Romano Andrés</p>
+  <p><strong>Alumno:</strong> Aballay Benjamín</p>
+  <p><strong>Curso:</strong> 5to 2da</p>
+
+  <div class="botones">
+    <button class="btn-mes" onclick="mostrar('marzo')">Marzo</button>
+    <button class="btn-mes" onclick="mostrar('abril')">Abril</button>
+    <button class="btn-mes" onclick="mostrar('mayo')">Mayo</button>
+  </div>
+</div>
+
+<!-- ===== PAGINA MARZO ===== -->
+<div id="marzo" class="pagina">
+  <button class="btn-volver" onclick="mostrar('principal')">← Volver a inicio</button>
+
+  <h1>Marzo</h1>
+  <p>lo visto en el mes</p>
+
+  <h2>Etapa de Diagnóstico y Herramientas</h2>
+  <p><strong>Interfaz Gráfica:</strong> Forma visual (ventanas, íconos) que facilita al usuario interactuar con la PC.</p>
+  <p><strong>Desfragmentador:</strong> Ordena los archivos dispersos en el disco duro para acelerar el acceso a los datos.</p>
+  <p><strong>Panel de Control:</strong> Se abre con Windows + R → comando control. Configura el hardware y software del sistema.</p>
+
+  <h3>Herramientas de Sistema Clave:</h3>
+  <ul>
+    <li><strong>Liberador de espacio:</strong> Borra archivos basura y temporales.</li>
+    <li><strong>Administrador de tareas:</strong> Controla los procesos en tiempo real.</li>
+    <li><strong>Firewall:</strong> Bloquea accesos no autorizados.</li>
+  </ul>
+  <p><strong>Atajos Rápidos:</strong> CTRL + C (Copiar), CTRL + V (Pegar), CTRL + Z (Deshacer).</p>
+
+  <h2>Diagrama y Conexiones del Ordenador</h2>
+  <ul>
+    <li><strong>Entrada:</strong> El usuario ingresa datos mediante periféricos (teclado, mouse).</li>
+    <li><strong>Procesador (CPU):</strong> Recibe, ejecuta instrucciones, realiza cálculos y almacena resultados.</li>
+    <li><strong>Memoria RAM:</strong> Almacena datos y programas temporalmente para un acceso rápido del CPU.</li>
+    <li><strong>Almacenamiento (HD/SSD):</strong> Guarda datos y programas a largo plazo de forma permanente.</li>
+    <li><strong>Tarjeta Gráfica:</strong> Procesa imágenes y video, enviando la señal final a la pantalla.</li>
+    <li><strong>Sistema Operativo (S.O.):</strong> Gestiona los recursos de hardware y coordina los programas.</li>
+  </ul>
+
+  <h2>Evolución de las Memorias RAM</h2>
+  <p><strong>Regla básica:</strong> + Pines = + Velocidad.</p>
+  <ul>
+    <li><strong>SDRAM:</strong> 168 pines (66-133 MHz). Sincronizada con el reloj, 1 dato por ciclo.</li>
+    <li><strong>DDR1:</strong> 184 pines (200-400 MHz). Transfiere 2 datos por ciclo.</li>
+    <li><strong>DDR2:</strong> 240 pines (400-800 MHz). Más rápida y de menor consumo.</li>
+    <li><strong>DDR3:</strong> 240 pines (800-1600 MHz). Mayor eficiencia.</li>
+    <li><strong>DDR4:</strong> 288 pines (1600-3200 MHz). Alto rendimiento.</li>
+    <li><strong>DDR5:</strong> 288 pines (4800-8400 MHz). Máxima velocidad actual.</li>
+  </ul>
+
+  <h2>Tipos de Placa Madre (Motherboard)</h2>
+  <ul>
+    <li><strong>AT:</strong> Antigua y grande, descontinuada.</li>
+    <li><strong>ATX:</strong> Formato estándar completo. Mayor expansión y potencia.</li>
+    <li><strong>Micro-ATX:</strong> Más pequeña que ATX, económica y con conexiones más limitadas.</li>
+    <li><strong>Mini-ITX:</strong> Muy compacta para PCs pequeñas, expansión muy limitada.</li>
+  </ul>
+  <p><strong>Diferencias clave:</strong> Varían según tamaño, cantidad de puertos (RAM, USB, PCI), compatibilidad de procesador (Intel/AMD) y tipo de memoria soportada.</p>
+
+  <h2>Arquitectura del Microprocesador (CPU)</h2>
+  <ul>
+    <li><strong>Núcleo:</strong> Unidad física independiente que ejecuta las instrucciones.</li>
+    <li><strong>Hilos:</strong> Hilos lógicos que permiten al S.O. organizar y procesar varias tareas en paralelo.</li>
+    <li><strong>Frecuencia:</strong> Velocidad medida en GHz (ciclos por segundo).</li>
+    <li><strong>TDP:</strong> Calor generado por el procesador medido en Watts; influye en el consumo.</li>
+    <li><strong>Cuello de Botella:</strong> Ocurre cuando un componente lento (ej: disco mecánico, poca RAM o CPU antiguo) limita el rendimiento total del sistema.</li>
+  </ul>
+
+  <h2>Voltajes de la Fuente</h2>
+  <ul>
+    <li><strong>Amarillo (+12V):</strong> CPU y GPU.</li>
+    <li><strong>Rojo (+5V):</strong> Discos y USB.</li>
+    <li><strong>Naranja (+3.3V):</strong> Placa madre y RAM.</li>
+    <li><strong>Otros:</strong> Negro (Tierra), Verde (Encendido), Gris (Power Good), Morado (Standby).</li>
+  </ul>
+</div>
+
+<!-- ===== PAGINA ABRIL ===== -->
+<div id="abril" class="pagina">
+  <button class="btn-volver" onclick="mostrar('principal')">← Volver a inicio</button>
+
+  <h1>Abril</h1>
+  <p>lo visto en este mes</p>
+
+  <h2>Placa Madre</h2>
+  <p>Actividades: Clasificar e identificar todos los componentes de una placa madre.</p>
+  <p>Investigar sobre la ubicación de los cables del panel frontal de la PC. Estudiar el diagrama de funcionamiento detallado del ordenador.</p>
+
+  <h3>Lista de componentes de placa madre</h3>
+  <ul>
+    <li>Batería CMOS (CR2032, CR2025, CR2016) — 210-230 mAh / 150 mAh / 75-90 mAh</li>
+    <li>Conectores F_USB1 y F_USB2</li>
+    <li>PCI Express x16 y PCI Express x4</li>
+    <li>PCI 1 y PCI 2</li>
+    <li>Conector TPM</li>
+    <li>Conector PCIE x1: 1, 2, 3</li>
+    <li>Conector COM</li>
+    <li>Conector de audio</li>
+    <li>Controladores de bus</li>
+    <li>Conectores CPU_FAN, SYS_FAN 1, 2, 3</li>
+    <li>Conectores de periféricos</li>
+    <li>Conector ATX 12V</li>
+    <li>Transistores MOSFET</li>
+    <li>Los chokes</li>
+    <li>Condensadores</li>
+    <li>Toma de CPU</li>
+    <li>Ranuras para tarjetas de memoria DIMM</li>
+    <li>Conector ATX</li>
+    <li>Ranura M.2</li>
+    <li>Chipset</li>
+    <li>Chip B-BIOS y M-BIOS</li>
+  </ul>
+
+  <p>Evaluación oral de los temas de la carpeta</p>
+
+  <h2>Actividad 1: Diagnóstico por códigos POST – Reparación</h2>
+  <h3>Conceptos clave</h3>
+  <ul>
+    <li><strong>POST:</strong> auto prueba de encendido — BIOS, sistema básico de entrada y salida; que verifica hardware crítico al encender.</li>
+    <li><strong>CMOS:</strong> chip que almacena configuración del BIOS. Se alimenta con una pila CR2032.</li>
+    <li><strong>RAM:</strong> memoria volátil; sin ella la PC no inicia.</li>
+    <li><strong>CPU:</strong> Unidad Central de Procesamiento — procesador — cerebro de la PC.</li>
+  </ul>
+  <p>Usted presiona el botón de encendido. Los cooler giran 2 segundos y la PC se apaga sola. No hay pitido al segundo intento para la misma.</p>
+  <ul>
+    <li>Según el síntoma, ¿cuáles 2 componentes críticos son los principales sospechosos? Justifique por qué no hay pitidos.</li>
+    <li>Explique qué es la pila CMOS y qué falla ocurre cuando se agota. ¿Podría ser la causa?</li>
+    <li>Ordene 3 pasos de diagnóstico sin abrir el gabinete.</li>
+    <li>Complete el informe técnico teórico.</li>
+  </ul>
+
+  <h3>RESPUESTAS</h3>
+  <p>Los 2 componentes críticos que son los principales sospechosos son: <strong>fuente de alimentación, placa madre</strong>. No hay pitido porque no se ejecutó el BIOS.</p>
+  <p>La pila CMOS almacena la fecha, hora y configuración del BIOS. Se descarta como sospechoso.</p>
+  <ul>
+    <li>Probar con otro cable de fuente de alimentación.</li>
+    <li>Desconectar todos los periféricos USB.</li>
+    <li>Oler si hay olor cerca de la PSU.</li>
+  </ul>
+
+  <div class="informe">
+    <h3>INFORME TECNICO</h3>
+    <p><strong>Falla detallada:</strong> Al presionar el botón de encendido, los cooler giran 2 segundos y la PC se apaga sola. No hay pitidos al segundo intento.</p>
+    <p><strong>Hipótesis:</strong> Las fallas se deben a fallas de la fuente de alimentación y placa madre. No hay pitidos porque no se inicia el BIOS.</p>
+    <p><strong>Descarte:</strong> Pila CMOS</p>
+    <p><strong>Método propuesto:</strong> Probar con otro cable de Fuente de alimentación, desconectar periféricos USB, chequear olor cerca de la PSU</p>
+    <p><strong>N. de seguridad:</strong> Pulsera antiestática</p>
+  </div>
+
+  <h2>Actividad 2: Análisis de Compatibilidad - Instalación avanzado</h2>
+  <h3>Conceptos clave</h3>
+  <ul>
+    <li><strong>SOCKET:</strong> zócalo de la placa madre donde encastra la CPU.</li>
+    <li><strong>DDR4/DDR5:</strong> generaciones de RAM no son compatibles entre sí.</li>
+    <li><strong>TDP/Potencia de Diseño Térmico:</strong> valor en watts que disipa una CPU, que la PSU y el cooler deben soportar.</li>
+    <li><strong>PCI-Express:</strong> Ranuras para CPU y placas de expansion versiones 3.0, 4.0, 5.0</li>
+  </ul>
+
+  <p><strong>CONSIGNA:</strong> "un cliente les pide armar una PC, le entrega: 1) CPU intel I5-12400, 2) placa madre ASUS B600 M, 3) RAM 16 GB DDR5 5200 MHZ, 4) GPU RTX 3060, 5) PSU 500W genérica"</p>
+  <ul>
+    <li>1 - Verificar la compatibilidad de CPU con la placa</li>
+    <li>2 - Verificar la compatibilidad con RAM con la placa, ¿funcionará? Justifique</li>
+    <li>3 - Analizar la PSU ¿es adecuada para esa GPU? ¿qué riesgo existe? Considere el TDP</li>
+    <li>4 - Completar el informe técnico</li>
+  </ul>
+
+  <h3>RESPUESTA</h3>
+  <p>Si es compatible porque I5 12400 usa socket LGA1700</p>
+  <p>La RAM con la placa madre son incompatibles, porque la RAM es DDR5 y la placa es DDR4, o sea no funcionará</p>
+  <p>No es adecuado porque la fuente es genérica y no da los voltios reales y hay riesgos que se quemen los componentes.</p>
+
+  <div class="informe">
+    <h3>INFORME</h3>
+    <p><strong>Solicitud:</strong> Ensamble de PC (ya sea gamer, genérica o edición)</p>
+    <p><strong>Componente 1:</strong> Es la RAM</p>
+    <p><strong>Componente 2:</strong> Es la PSU de 500W, es insuficiente y sin certificación de seguridad para la GPU</p>
+    <p><strong>Riesgo detectado:</strong> Carga a los componentes de alto valor, "incendio"</p>
+    <p><strong>Solución propuesta:</strong> Como solución podemos reemplazar la PSU por una de 650W con conector PCI Express 8 y 6 pines</p>
+    <p><strong>Norma aplicada:</strong> Son la verificación de hardware de PSU y seguridad: no instalar hardware completo</p>
+  </div>
+
+  <h2>Análisis de Rendimiento - Optimización del sistema</h2>
+  <h3>Conceptos clave</h3>
+  <ul>
+    <li><strong>Cuello de botella:</strong> Componente que limita el rendimiento del sistema.</li>
+    <li><strong>Administrador de tareas:</strong> Utilidad de Windows, sirve para ver uso de CPU, RAM, disco, red.</li>
+    <li><strong>Memoria virtual:</strong> Espacio del HDD/SSD que Windows usa como RAM de emergencia. Es muy lenta.</li>
+    <li><strong>Swapping:</strong> Proceso de mover datos de RAM a memoria virtual por falta de RAM física. Causa lentitud extrema.</li>
+  </ul>
+
+  <p><strong>CONSIGNA:</strong> Usted abrió el administrador de tareas en una PC con Windows 11 y observa: CPU 15%, RAM 97%, disco 100% activo, GPU 2%. La PC está muy lenta al abrir Chrome con la pestaña.</p>
+  <ul>
+    <li>Identifique cuál es el "cuello de botella" principal: ¿es CPU, RAM o disco? Justifique con los porcentajes. → RAM, aunque el 100% es una consecuencia.</li>
+    <li>Explique qué es ese proceso de mover datos y por qué el disco está al 100% si la RAM está al 97%.</li>
+    <li>Proponga 3 soluciones, ordenadas de menor a mayor costo, para resolver el problema.</li>
+    <li>Complete el informe técnico.</li>
+  </ul>
+
+  <h3>Respuestas:</h3>
+  <p><strong>Cuello de botella principal:</strong> RAM, porque aunque el disco esté al 100% es una consecuencia.</p>
+  <p>Al agotarse la RAM física, Windows mueve datos de RAM al archivo de paginación en el disco, el disco al 100% escribiendo y leyendo esos datos, que es 100 veces más lento que la RAM. Por eso se congela.</p>
+  <p><strong>Soluciones ordenadas por costo:</strong></p>
+  <ul>
+    <li><strong>Costo 0:</strong> Cerrar programas y pestañas. Limitar inicio automático. Limitar RAM.</li>
+    <li><strong>Costo bajo:</strong> Optimizar Windows, desactivar efectos visuales, ajustar memoria virtual.</li>
+    <li><strong>Costo alto — solución definitiva:</strong> Ampliar RAM física, instalar 8GB adicionales mínimo.</li>
+  </ul>
+
+  <div class="informe">
+    <h3>INFORME</h3>
+    <p><strong>Síntoma:</strong> Lentitud general del SO — Uso de RAM 97%, disco duro 100%</p>
+    <p><strong>Diagnóstico:</strong> Cuello de botella de RAM</p>
+    <p><strong>Causa raíz:</strong> RAM física insuficiente para la carga de trabajo del usuario</p>
+    <p><strong>Solución inmediata:</strong> Cierre de aplicaciones</p>
+    <p><strong>Solución Definitiva:</strong> Ampliación de RAM a 16 GB</p>
+    <p><strong>Norma aplicada:</strong> Ampliación de RAM 16GB total / Optimizar el uso de recursos</p>
+  </div>
+
+  <h3>Medidas de protección de PSU vs riesgo:</h3>
+  <p><strong>Bajo tensión (UVP):</strong> 15V → suele activación / 5V → 4V – 4.3V / 3V → 2.8V – 3V</p>
+  <p><strong>Sobre tensión (OVP):</strong></p>
+
+  <table>
+    <tr><th>VOLTAJE</th><th>ACTIVACION MINIMO</th><th>TIPICO</th><th>MAXIMO</th></tr>
+    <tr><td>12V+</td><td>13.4V</td><td>15V</td><td>A 5.8V</td></tr>
+    <tr><td>5V+</td><td>5.74V</td><td>63V</td><td>7V</td></tr>
+    <tr><td>23V+</td><td>3.36V</td><td>48V</td><td>43V</td></tr>
+    <tr><td>al menos</td><td></td><td>4V</td><td></td></tr>
+  </table>
+
+  <h2>Actividad 4: Conceptos clave</h2>
+  <ul>
+    <li><strong>MATAFUEGOS CLASE C:</strong> Para fuegos eléctricos. Usar polvo ABC o CO2 (dióxido de carbono). Nunca agua.</li>
+    <li><strong>DISYUNTOR DIFERENCIAL:</strong> Dispositivo que corta la energía si detecta fuga a tierra. Protege a la persona.</li>
+    <li><strong>PUESTA A TIERRA:</strong> Tercer pata del enchufe. Deriva descargas a tierra, no a la persona.</li>
+    <li><strong>ZONA ESD PROTEGIDA (EPA):</strong> Área de trabajo con mantas y pulseras disipativas.</li>
+  </ul>
+
+  <p><strong>Consigna 2:</strong> Ustedes deben cambiar una PSU en el taller. Describan el proceso paso a paso, desde que ingresa hasta que termina.</p>
+  <ul>
+    <li>Mencione 3 EPP (Elementos de Protección Personal) que usaría y para qué.</li>
+    <li>¿Por qué nunca se debe abrir una PSU? ¿Qué componente interno guarda carga mortal?</li>
+    <li>Explique qué haría si el conector de PC nuevo salta el "disyuntor diferencial" del taller.</li>
+    <li>Complete el informe de procedimiento seguro.</li>
+  </ul>
+
+  <h3>RESPUESTAS</h3>
+  <ul>
+    <li><strong>EPP 1 - Pulsera antiestática:</strong> previene ESD a la placa madre.</li>
+    <li><strong>EPP 2 - Calzado de seguridad dieléctrico:</strong> aísla la descarga a tierra.</li>
+    <li><strong>EPP 3 - Anteojos de seguridad:</strong> protegen de explosión de capacitores.</li>
+  </ul>
+  <p><strong>Peligro de la PSU:</strong> Nunca se abre porque los capacitores de la etapa primaria almacena 300W (DC: corriente continua) incluso teniendo desenchufado. La descarga puede ser mortal.</p>
+  <p><strong>Acción ante reto de disyuntor:</strong> No tocar inmediatamente. Significa que hay una fuga de corriente alterna de la PSU nueva. Indica una falla peligrosa. Se debe retirar la PSU y etiquetarla como fuera de uso/derivar a personal certificado.</p>
+
+  <div class="informe">
+    <h3>INFORME TECNICO</h3>
+    <p><strong>Tarea:</strong> Reemplazo de PSU (Power Supply Unit)</p>
+    <p><strong>Riesgos identificados:</strong> 1. Riesgo eléctrico: electrocución por 220V AC (Alternating Current). 2. Riesgo ESD: daño a componentes. 3. Riesgo mecánico: cortes con chapa.</p>
+    <p><strong>Medidas preventivas:</strong> 1. Desenergizar y verificar ausencia de tensión. 2. Uso de EPP y zona EPA. 3. No abrir PSU. 4. Verificar puesta a tierra del taller.</p>
+    <p><strong>Procedimiento:</strong> 1. Desconectar 220V. 2. Descargar estática. 3. Colocar pulsera. 4. Desconectar cables ATX, CPU, PCI-E. 5. Retirar tornillos. 6. Instalar nueva PSU. 7. Reconectar. 8. Prueba funcional.</p>
+    <p><strong>Protocolo de emergencia:</strong> Ante chispa/humo: usar matafuego clase C. Ante electrocución: cortar energía general y llamar a emergencias. No tocar a la víctima.</p>
+  </div>
+</div>
+
+<!-- ===== PAGINA MAYO ===== -->
+<div id="mayo" class="pagina">
+  <button class="btn-volver" onclick="mostrar('principal')">← Volver a inicio</button>
+
+  <h1>Mayo</h1>
+  <p>lo visto en el mes</p>
+
+  <h2>Ergonomía en el puesto técnico</h2>
+  <h3>Conceptos clave:</h3>
+  <ul>
+    <li><strong>TME (Trastorno Músculo-Esquelético):</strong> Lesiones por mala postura. Ej: tendinitis, lumbalgia.</li>
+    <li><strong>LEY 19.587:</strong> Ley de Higiene y Seguridad en el Trabajo en Argentina.</li>
+    <li><strong>LUX:</strong> Unidad de medida de iluminación. Un taller requiere 500 lux mínimo.</li>
+    <li><strong>PLANO DE TRABAJO:</strong> LA MESA. Debe estar entre 70 y 75 cm para trabajar sentado.</li>
+  </ul>
+
+  <p><strong>CONSIGNA:</strong> Usted trabaja 6 horas diarias reparando notebook en una mesa de 90 cm, una silla sin respaldo y una lámpara que genera sombra. Al final del día siente dolor en cervical y muñecas.</p>
+  <ul>
+    <li>Identifique 3 errores de ergonomía en el puesto descripto según ley 19.587.</li>
+    <li>Explique qué es un TME y cómo se relaciona el dolor de muñecas con la altura de la mesa.</li>
+    <li>Proponga 3 correcciones al puesto de trabajo para cumplir normas de ergonomía.</li>
+  </ul>
+
+  <h3>RESPUESTAS</h3>
+  <ul>
+    <li><strong>1. Altura de plano de trabajo:</strong> 90 cm es altura para trabajar de pie. Para sentado debe ser 70-75 cm. Obliga a levantar hombros.</li>
+    <li><strong>2. Silla:</strong> sin respaldo ni apoyo lumbar no permite mantener la correcta postura de la columna.</li>
+    <li><strong>3. Iluminación:</strong> las sombras generan fatiga visual y obligan a posturas forzadas para ver.</li>
+  </ul>
+  <p>Los TME son lesiones en músculos, tendones y nervios por posturas forzadas. Con mesa a 90 cm, usted debe flexionar las muñecas hacia arriba para tipear, comprimiendo el túnel carpiano. Esto causa inflamación y dolor, pudiendo derivar en el síndrome del túnel carpiano.</p>
+  <p><strong>Correcciones:</strong></p>
+  <ul>
+    <li>1. Bajar la mesa o usar una silla regulable en altura para que los codos queden a 90°.</li>
+    <li>2. Proveer silla ergonómica con apoyo lumbar, regulable y apoyabrazos.</li>
+    <li>3. Instalar luminaria de 500 lux LED sin sombras, con luz difusa desde arriba.</li>
+  </ul>
+
+  <div class="informe">
+    <h3>INFORME TECNICO</h3>
+    <p><strong>Puesto evaluado:</strong> Banco de reparación de notebook</p>
+    <p><strong>Inc. Ley 19.587:</strong> Art 6: Altura de plano de trabajo inadecuada. Art 8: Silla no ergonómica. Art 10: Iluminación deficiente — de 500 lúmenes</p>
+    <p><strong>Riesgos para la salud:</strong> Desarrollo de TME: Cervicalgia por elevación de hombros, síndrome del túnel carpiano por flexión de muñecas, fatiga visual</p>
+    <p><strong>Medidas correctivas:</strong> 1. Adecuar altura de mesa a 72 cm. 2. Proveer silla con 5 apoyos, regulable y apoyo lumbar. 3. Instalar panel LED 600x600 de 40W</p>
+    <p><strong>Norma de referencia:</strong> Ley 19.587 de Higiene y Seguridad en argentina</p>
+  </div>
+
+  <h2>Actividad 6: Redes y direccionamiento IP</h2>
+  <h3>CONCEPTOS CLAVE:</h3>
+  <ul>
+    <li><strong>LAN:</strong> Red de computadoras en un área limitada, como un aula.</li>
+    <li><strong>IP:</strong> Dirección numérica que identifica a cada dispositivo en la red. Ej: 192.168.1.10</li>
+    <li><strong>DHCP:</strong> Servicio del router que asigna IP automáticamente.</li>
+    <li><strong>CONFLICTO DE IP:</strong> Ocurre cuando 2 PC tienen la misma dirección IP. Ninguna tiene red.</li>
+  </ul>
+
+  <p><strong>Consigna:</strong> Usted debe conectar 15 PC de un aula a un router Wi-Fi. Al conectar la PC número 10, esta y la número 2 pierden internet. Al revisar, ambas tienen la IP 192.168.1.10</p>
+  <ul>
+    <li>¿Qué problema de red ocurrió? Defina conflicto de IP.</li>
+    <li>Explique 2 causas posibles: una relacionada con DHCP y otra con configuración manual.</li>
+    <li>Proponga la solución que usted aplicaría como técnico para resolverlo y evitar que pase de nuevo.</li>
+    <li>Complete el informe técnico.</li>
+  </ul>
+
+  <h3>RESPUESTAS</h3>
+  <p><strong>Problema:</strong> conflicto de red, es un error de tipo 3 del modelo OSI. Conflicto de IP es cuando 2 PC tienen la misma IP. El switch no sabe a cuál entregar el paquete y ambas quedan sin conexión.</p>
+  <p><strong>Causa posible 1 - DHCP:</strong> el servidor DHCP del router asignó la .10 a la PC N°10, sin detectar que estaba en uso. Sucede solo si expiró mal el tiempo.</p>
+  <p><strong>Causa 2:</strong> Alguien configuró la PC con IP estática y el DHCP la entregó a otra PC porque no sabía que estaba ocupada.</p>
+  <p><strong>Solución del técnico:</strong> solución inmediata: en la PC N°10, ejecutar en CMD (Command Prompt/símbolo del sistema) los comandos</p>
+
+  <div class="informe">
+    <h3>INFORME</h3>
+    <p><strong>Incidencia:</strong> Pérdida de conectividad en PC N°2 y PC N°10</p>
+    <p><strong>Diagnóstico:</strong> IP duplicada 192.168.1.10</p>
+    <p><strong>Causa raíz:</strong> Asignación de IP estática dentro del rango del DHCP sin crear reserva. Falla de administración de red</p>
+    <p><strong>Protocolo de solución:</strong> 1. Liberación y renovación de IP vía CMD. Verificación de conectividad con ping 8.8.8.8. Acceso a router para crear reserva DHCP por MAC Address</p>
+    <p><strong>Prevención:</strong> Documentar todas las IP estáticas. Excluir el rango .2 a .20 del pool DHCP para uso de servidores e impresoras. Capacitar al personal</p>
+    <p><strong>Normas aplicadas:</strong> IEEE 802.3 Estándar Ethernet, Buenas prácticas de administración de LAN</p>
+  </div>
+
+  <h2>Estresamiento de Hardware y diagnóstico de sistemas</h2>
+  <ul>
+    <li>Proceso de someter componentes informáticos a condiciones extremas de trabajo.</li>
+    <li>Llevar las capacidades técnicas del equipo al límite máximo.</li>
+    <li>Evaluar la estabilidad y el rendimiento general del sistema.</li>
+    <li>Busca determinar el punto exacto de fallo o ruptura técnico.</li>
+  </ul>
+
+  <p><strong>EXPLICACIÓN:</strong> El estresamiento de hardware no es un uso cotidiano del equipo; es una simulación controlada donde obligamos a los componentes a trabajar al 100% de su capacidad para comprobar si es seguro, estable y confiable bajo máxima presión.</p>
+
+  <p><strong>ACTIVIDAD 1:</strong> Si ustedes compraran una PC nueva para trabajar de forma intensiva, ¿por qué creen que sería importante realizar una prueba de estresamiento antes de usarla?</p>
+  <p><strong>R=</strong> Creo que sería importante realizar una prueba de estresamiento antes de usarla, porque la prueba nos ayudaría a saber cuáles fallas tiene la computadora y poder corregirlas para usarla a mi gusto.</p>
+
+  <h3>OBJETIVOS DE LAS PRUEBAS DE ESTRÉS:</h3>
+  <ul>
+    <li>Detectar fallas latentes físicas antes del uso cotidiano.</li>
+    <li>Verificar la eficiencia real de los sistemas de refrigeración.</li>
+    <li>Garantizar la confiabilidad operativa de PC de servidores.</li>
+    <li>Comprobar la estabilidad del sistema al realizar modificaciones de velocidad.</li>
+  </ul>
+
+  <p><strong>ACTIVIDAD 2:</strong> Una empresa compró 10 PC para su área de diseño gráfico, pero no les realizó ninguna prueba de esfuerzo. A los 3 meses, 5 PC se apagan solas a mitad del día. Identifique cuál de los objetivos del cuidado se incumplió y redacte una recomendación técnica a los dueños de la empresa.</p>
+
+  <h3>COMPONENTES CRÍTICOS A EVALUAR:</h3>
+  <ul>
+    <li><strong>CPU:</strong> Ejecuta cálculos matemáticos y continuos.</li>
+    <li><strong>GPU:</strong> Procesa millones de operaciones visuales simultáneas.</li>
+    <li><strong>RAM:</strong> Almacena y lee volúmenes máximos de datos temporales.</li>
+    <li><strong>PSU:</strong> Entrega la potencia máxima requerida.</li>
+  </ul>
+
+  <p><strong>ACTIVIDAD 3:</strong> Relacione cada síntoma de fallo con el componente que lo produce:</p>
+  <ul>
+    <li>La pantalla muestra texturas deformadas o colores corruptos en un entorno 3D. → CORRESPONDE A UNA GPU POR FALLO DE RENDERIZADO</li>
+    <li>El SO se tilda por completo al procesar una planilla de cálculo gigante. → CPU POR SATURACIÓN DE CÁLCULOS DE HILOS</li>
+    <li>La PC se apaga por completo y de golpe sin previo aviso. → POR CORTE DE SOBRECALENTAMIENTO O FALTA DE POTENCIA</li>
+  </ul>
+
+  <h3>4. Riesgos y medidas de seguridad</h3>
+  <ul>
+    <li>Elevación extrema de la temperatura interna de los componentes.</li>
+    <li>Desgaste acelerado de la vida útil del silicio.</li>
+    <li>Apagado repentino por la activación de protecciones térmicas.</li>
+    <li>Riesgo de daño permanente ante una refrigeración deficiente.</li>
+  </ul>
+  <p>Es vital que ustedes comprendan que el estresamiento de hardware es una herramienta de diagnóstico potente, pero peligrosa si se usa de forma irresponsable. Al exigir el máximo rendimiento, la corriente eléctrica fluye con fuerza y genera muchísimo calor. Si los ventiladores están sucios, si la pasta térmica está seca o la fabricación está muy holgada, el componente puede dañarse físicamente. Por eso, antes de iniciar cualquier prueba, ustedes siempre deben instalar un software que les permita monitorear las temperaturas en tiempo real.</p>
+
+  <h3>ACTIVIDAD PRÁCTICA N° 4:</h3>
+  <p>Protocolo de seguridad de 3 pasos antes de iniciar la prueba:</p>
+  <ul>
+    <li><strong>Paso 1 - Inspección de sistemas de ventilación:</strong> verificar si los ventiladores no tienen polvo y que sea la ventilación adecuada.</li>
+    <li><strong>Paso 2 - Monitorear temperatura:</strong> instalar y abrir software de monitoreo para verificar la temperatura del procesador y demás componentes.</li>
+    <li><strong>Paso 3 - Revisar condiciones de trabajo:</strong> que sea un ambiente fresco, cerrar programas innecesarios, verificar el correcto funcionamiento de la PSU antes de la prueba.</li>
+  </ul>
+
+  <h2>Guía de programas gratuitos para pruebas de estrés</h2>
+  <ul>
+    <li><strong>Prime95:</strong> Software enfocado en la exigencia máxima del procesador (CPU) y memoria RAM mediante cálculos matemáticos complejos.</li>
+    <li><strong>FurMark:</strong> Herramienta de diagnóstico para la tarjeta gráfica (GPU) que utiliza renderizado en 3 dimensiones de alta densidad.</li>
+    <li><strong>HWMonitor:</strong> Aplicación pasiva que registra en tiempo real voltajes, velocidades de ventiladores y temperaturas de hardware.</li>
+  </ul>
+  <p>Para realizar estas pruebas, ustedes no pueden usar programas comunes. Necesitan herramientas de software específicas diseñadas por ingenieros para empujar los componentes al límite de su fuerza. Prime95 obligará al procesador a resolver millones de fórmulas por segundo sin descanso. FurMark pondrá en la pantalla una imagen tridimensional pesada que obligará a la tarjeta gráfica a calentarse y trabajar al máximo, mientras ejecutan estos programas, ustedes deben tener abierto siempre HWMonitor, que funciona como tablero de a bordo, indicándoles los grados exactos de temperatura.</p>
+
+  <h3>ACTIVIDAD PRÁCTICA N° 5: Diagrama de flujo</h3>
+  <p>INICIO → Abrir HWMonitor → Verificar temperaturas iniciales → Abrir FurMark → Iniciar prueba de estrés → Monitorear temperatura → ¿Temperatura segura? → SÍ: Seguir prueba (vuelve a Monitorear) / NO: Detener FurMark → Cerrar FurMark → Cerrar HWMonitor → FIN</p>
+
+  <h2>Planilla de registro de datos (Práctica de laboratorio)</h2>
+  <ul>
+    <li>Formato obligatorio de control para documentar el comportamiento técnico del hardware.</li>
+    <li>Registra los valores iniciales (reposo), intermedios (carga larga) y finales (enfriamiento).</li>
+    <li>Permite diagnosticar fallas de refrigeración mediante la comparación de datos cuantitativos.</li>
+  </ul>
+
+  <h3>Actividad Práctica N°6:</h3>
+  <p>Caso: Una CPU arranca fría a 40°C. Al activar Prime95, a los 5 minutos alcanza los 72°C. A los 10 minutos se estabiliza en 78°C. Al apagar el test, a los 2 minutos desciende a 45°C.</p>
+
+  <table>
+    <tr><th>Campo</th><th>Dato</th></tr>
+    <tr><td>Componente evaluado</td><td>CPU</td></tr>
+    <tr><td>Software utilizado</td><td>Prime95</td></tr>
+    <tr><td>Temp. inicial (Reposo)</td><td>40°C</td></tr>
+    <tr><td>Temp. máxima (5 min)</td><td>72°C</td></tr>
+    <tr><td>Temp. estabilizada (10 min)</td><td>78°C</td></tr>
+    <tr><td>Temp. post-prueba (enfriamiento)</td><td>45°C</td></tr>
+    <tr><td>Estado del equipo</td><td>Prueba aprobada sin apagado</td></tr>
+  </table>
+
+  <h2>7. Evaluación Teórica Final</h2>
+
+  <p><strong>Pregunta 1:</strong> Si ustedes definen el concepto de "estresamiento de Hardware" ¿Cuál es la descripción más precisa?</p>
+  <ul>
+    <li>a) Un mantenimiento de rutina que se realiza mensualmente, por limpiar el SO.</li>
+    <li><strong>b) El proceso de exigir los componentes al 100% de su capacidad bajo condiciones controladas ✓</strong></li>
+    <li>c) Una técnica de programación para acelerar la velocidad de la conexión a internet.</li>
+    <li>d) El desgaste natural que sufre una computadora tras 5 años de uso continuo.</li>
+  </ul>
+
+  <p><strong>Pregunta 2:</strong> Durante una auditoría técnica en una empresa, ¿cuál de los siguientes motivos justifica que ustedes realicen una prueba de esfuerzo?</p>
+  <ul>
+    <li>a) Comprobar si la licencia del paquete de oficina está activa.</li>
+    <li><strong>b) Detectar fallas físicas ocultas y verificar la eficiencia de la refrigeración antes de usar los equipos ✓</strong></li>
+    <li>c) Borrar de forma definitiva los virus y archivos temp. del disco.</li>
+    <li>d) Decolorar el gabinete para verificar la calidad del plástico exterior.</li>
+  </ul>
+
+  <p><strong>Pregunta 3:</strong> Si una computadora se apaga por completo y de golpe, ¿qué componente deben sospechar que está fallando principalmente?</p>
+  <ul>
+    <li>a) GPU</li>
+    <li>b) RAM</li>
+    <li><strong>c) Fuente de alimentación ✓</strong></li>
+    <li>d) Monitor o pantalla</li>
+  </ul>
+
+  <p><strong>Pregunta 4:</strong> ¿Cuál es el orden metodológico correcto para ejecutar una prueba de diagnóstico segura?</p>
+  <ul>
+    <li>a) Ejecutar el programa de estrés, apagar la PC y luego abrir el monitor de temperaturas.</li>
+    <li><strong>b) Abrir el software de monitoreo (HWMonitor), registrar la temperatura inicial, iniciar el programa de estrés y controlar los valores en tiempo real ✓</strong></li>
+    <li>c) Iniciar el programa de estrés (FurMark) por 2 horas y, si la máquina no explota, darlo por aprobado.</li>
+    <li>d) Modificar las velocidades de los ventiladores al mínimo y luego estresar el procesador con Prime95.</li>
+  </ul>
+
+  <p><strong>Pregunta 5:</strong> Al analizar la planilla, la temperatura escaló de 40°C a 98°C en menos de 30 segundos. ¿Qué acción técnica inmediata deben tomar?</p>
+  <ul>
+    <li>a) Continuar la prueba por 10 minutos más para ver si el silicio se estabiliza solo.</li>
+    <li>b) Apagar la pantalla de la PC para que el procesador descanse visualmente.</li>
+    <li><strong>c) Abortar la prueba inmediatamente para evitar un daño permanente por sobrecalentamiento ✓</strong></li>
+    <li>d) Cambiar el software de monitoreo porque el programa seguramente está fallado.</li>
+  </ul>
+</div>
+
+<script>
+  function mostrar(id) {
+    var paginas = document.querySelectorAll('.pagina');
+    for (var i = 0; i < paginas.length; i++) {
+      paginas[i].classList.remove('activa');
+    }
+    document.getElementById(id).classList.add('activa');
+    window.scrollTo(0, 0);
+  }
+</script>
+
+</body>
+</html>
